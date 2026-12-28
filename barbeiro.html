@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Barbearia DG | Barbeiro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>ÁREA DO BARBEIRO</h1></header>
+<main>
+<p id="msg"></p>
+<section id="login">
+<form id="fLogin">
+<label for="email">E-mail</label><input id="email" type="email" required>
+<label for="senha">Senha</label><input id="senha" type="password" required>
+<button>Entrar</button>
+</form>
+</section>
+<div id="painel" class="oculto">
+<section><h2>Agendamentos</h2><button type="button" class="sec" id="atualizar">Atualizar</button><div id="agenda"></div></section>
+<section><h2>Cortes e valores</h2><div id="servicos"></div><button type="button" class="sec" id="novo">+ Novo corte</button></section>
+<section><h2>Horários, Pix e telefone</h2>
+<form id="fCfg">
+<label for="abre">Abre</label><input type="time" id="abre" required>
+<label for="fecha">Fecha</label><input type="time" id="fecha" required>
+<label for="intervalo">Minutos entre horários</label><input type="number" id="intervalo" min="10" max="240" required>
+<label>Dias abertos</label><div class="dias" id="dias"></div>
+<label for="telefone">WhatsApp (DDD + número)</label><input id="telefone" required>
+<label for="pix_chave">Chave Pix</label><input id="pix_chave">
+<label for="pix_titular">Titular</label><input id="pix_titular">
+<label for="pix_banco">Banco</label><input id="pix_banco">
+<button>Salvar</button>
+</form>
+</section>
+<button type="button" class="sec" id="sair">Sair</button>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="barbeiro.js"></script>
+</body>
+</html>

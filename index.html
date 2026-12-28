@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barbearia DG | Agende seu horário</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>BARBEARIA DG</h1><p>✂️ Agende seu horário em São Paulo</p></header>
+<main>
+<p id="aviso"></p>
+<form id="form">
+<section>
+<h2>1. Corte</h2>
+<select id="servico" required></select>
+<h2 style="margin-top:16px">2. Dia e horário</h2>
+<input type="date" id="data" required>
+<p id="semHora"></p>
+<div class="grade" id="horas"></div>
+</section>
+<section>
+<h2>3. Seus dados</h2>
+<label for="nome">Nome</label><input id="nome" required maxlength="60">
+<label for="tel">WhatsApp com DDD</label><input id="tel" type="tel" required maxlength="20">
+<label for="pag">Pagamento</label>
+<select id="pag"><option value="barbearia">Na barbearia</option><option value="pix">Antecipado por Pix</option></select>
+<button id="enviar">Agendar</button>
+<p id="msg"></p>
+</section>
+</form>
+<section id="ok" class="oculto">
+<h2>Horário reservado ✅</h2>
+<p id="resumo"></p>
+<div id="pix" class="oculto">
+<p>Chave Pix: <b id="chave"></b><br><span id="titular"></span></p>
+<button type="button" class="sec" id="copiar">Copiar chave Pix</button>
+</div>
+<a id="zap" target="_blank" rel="noopener"><button type="button">Avisar a barbearia no WhatsApp</button></a>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="cliente.js"></script>
+</body>
+</html>
