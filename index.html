@@ -7,9 +7,17 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>BARBEARIA DG</h1><p>✂️ Agende seu horário em São Paulo</p></header>
+<nav><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#form">Agendar</a><a href="#horarios">Horários</a><a href="#contato">Contato</a></nav>
+<header id="inicio" class="hero">
+<h1>BARBEARIA DG</h1>
+<p class="slogan">ESTILO • CONFIANÇA • ATITUDE</p>
+<p class="chamada">Seu estilo, nossa prioridade!</p>
+<p>Agende seu horário de forma rápida e prática.</p>
+<a class="botao" href="#form">Agendar horário →</a>
+</header>
 <main>
 <p id="aviso"></p>
+<section id="servicos"><h2>Serviços</h2><ul id="lista"><li>Carregando...</li></ul></section>
 <form id="form">
 <section>
 <h2>1. Corte</h2>
@@ -38,6 +46,9 @@
 </div>
 <a id="zap" target="_blank" rel="noopener"><button type="button">Avisar a barbearia no WhatsApp</button></a>
 </section>
+<section id="horarios"><h2>Horários</h2><p id="funciona">Carregando...</p></section>
+<section id="contato"><h2>Contato</h2><p>São Paulo • <a id="contatoZap" href="https://wa.me/5511964681698" target="_blank" rel="noopener">Chamar no WhatsApp</a></p></section>
+<p class="rodape"><a href="barbeiro.html">🔒 Área do barbeiro</a></p>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="config.js"></script>

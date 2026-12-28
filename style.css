@@ -20,3 +20,14 @@ button:disabled{opacity:.5}
 a{color:#c9a24b}
 .oculto{display:none}
 #aviso,#msg{text-align:center;color:#ffd479}
+html{scroll-behavior:smooth}
+nav{position:sticky;top:0;z-index:1;display:flex;justify-content:space-around;padding:12px 4px;background:#000;font-size:.9rem}
+nav a{text-decoration:none}
+.hero{padding:56px 16px;background:radial-gradient(circle at top,#3b1d5e,#111 75%)}
+.slogan{letter-spacing:3px;font-size:.8rem}
+.chamada{font:700 1.6rem Georgia,serif;margin:20px 0 4px}
+.botao{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:30px;background:#c9a24b;color:#111;font-weight:700;text-decoration:none}
+section,#form{scroll-margin-top:56px}
+#lista{list-style:none;margin:0;padding:0}
+#lista li{padding:8px 0;border-bottom:1px solid #333}
+.rodape{text-align:center}

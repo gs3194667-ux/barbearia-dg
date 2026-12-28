@@ -6,6 +6,8 @@ async function iniciar() {
   $("data").min = $("data").value = hojeSP();
   if (!db) {
     $("aviso").textContent = "Agendamento ainda não conectado (falta a chave no config.js).";
+    $("lista").replaceChildren(el("li", "Em breve."));
+    $("funciona").textContent = "Em breve.";
     $("enviar").disabled = true;
     return;
   }
@@ -21,7 +23,16 @@ async function iniciar() {
   cfg = c.data;
   servicos = s.data;
   $("servico").replaceChildren(...servicos.map((x) => new Option(`${x.nome} - ${reais(x.preco)}`, x.id)));
+  mostrarInfo();
   await carregarHoras();
+}
+
+function mostrarInfo() {
+  $("lista").replaceChildren(...servicos.map((x) => el("li", `${x.nome} - ${reais(x.preco)}`)));
+  const nomes = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+  $("funciona").textContent =
+    `${cfg.dias.map((d) => nomes[d]).join(", ")}, das ${cfg.abre.slice(0, 5)} às ${cfg.fecha.slice(0, 5)}`;
+  $("contatoZap").href = "https://wa.me/55" + cfg.telefone;
 }
 
 async function carregarHoras() {
