@@ -7,6 +7,15 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="entrada"><div class="quadro"><svg viewBox="0 0 390 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Barbearia com cadeira, espelho e poste de barbeiro">
+<rect width="390" height="560" fill="#241a2e"/><rect y="400" width="390" height="160" fill="#171017"/>
+<path d="M0 400h390M60 400L0 500M130 400L95 560M195 400v160M260 400l35 160M330 400l60 100" stroke="#3a2a3f" stroke-width="2"/>
+<path d="M195 30v40" stroke="#c9a24b" stroke-width="3"/><path d="M165 100q30-55 60 0z" fill="#c9a24b"/><circle cx="195" cy="115" r="55" fill="#ffd479" opacity=".12"/>
+<rect x="105" y="125" width="180" height="200" rx="90" fill="#8fb4c4" stroke="#c9a24b" stroke-width="8"/><path d="M135 210l60-55M145 245l95-88" stroke="#fff" stroke-width="7" opacity=".35" stroke-linecap="round"/>
+<g transform="translate(28 150)"><rect width="34" height="150" fill="#f4efe6"/><path d="M0 20l34-20v25L0 45zM0 70l34-20v25L0 95zM0 120l34-20v25L0 145z" fill="#b3261e"/><path d="M0 45l34-20v25L0 70zM0 95l34-20v25L0 120z" fill="#2456a6"/><rect x="-6" y="-14" width="46" height="16" rx="6" fill="#c9a24b"/><rect x="-6" y="148" width="46" height="16" rx="6" fill="#c9a24b"/></g>
+<rect x="315" y="240" width="60" height="8" fill="#c9a24b"/><rect x="323" y="210" width="12" height="30" fill="#7fae8a"/><rect x="345" y="220" width="18" height="20" fill="#e9dcc4"/>
+<rect x="150" y="270" width="90" height="100" rx="24" fill="#7a2e2a"/><rect x="174" y="252" width="42" height="26" rx="10" fill="#7a2e2a"/><rect x="130" y="355" width="130" height="36" rx="14" fill="#963a34"/><path d="M128 340h28v14h-28zM234 340h28v14h-28z" fill="#c9a24b"/><rect x="182" y="390" width="26" height="55" fill="#aaa"/><ellipse cx="195" cy="450" rx="58" ry="14" fill="#888"/><path d="M165 390l-20 50h-25" stroke="#c9a24b" stroke-width="7" fill="none"/>
+</svg><div class="texto"><h1>BARBEARIA DG</h1><p>Seja bem-vindo!</p><button type="button" id="bEntrar">Entrar</button></div></div></div>
 <nav><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#form">Agendar</a><a href="#horarios">Horários</a><a href="#contato">Contato</a></nav>
 <header id="inicio" class="hero">
 <h1>BARBEARIA DG</h1>
@@ -51,6 +60,7 @@
 <p class="rodape"><a href="barbeiro.html">🔒 Área do barbeiro</a></p>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>document.getElementById("bEntrar").onclick=()=>document.getElementById("entrada").remove();</script>
 <script src="config.js"></script>
 <script src="cliente.js"></script>
 </body>
